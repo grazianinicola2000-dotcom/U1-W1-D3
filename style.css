@@ -1,3 +1,95 @@
+@import url("https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
 body {
   margin: 0;
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+
+h1,
+h3,
+h4 {
+  font-family: "Merriweather", serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+  color: #333333;
+}
+
+header {
+  text-align: center;
+}
+
+header img {
+  max-width: 12%;
+}
+
+header p {
+  font-size: 80%;
+  color: #004d4c;
+  background-color: #fdfbf1;
+  border-top: 1px solid #ffd877;
+  margin-block: 0;
+  padding-block: 8px;
+}
+
+main {
+  margin-inline: 30%;
+  max-width: 40%;
+}
+
+main video {
+  max-width: 100%;
+  border-radius: 3%;
+  box-shadow: 10px 10px 5px #dfe3e6;
+}
+
+h1 {
+  text-align: center;
+  color: #333333;
+}
+
+h6 {
+  text-align: center;
+  font-size: 12px;
+  margin-top: 3%;
+  color: #999999;
+  font-weight: 500;
+}
+
+.related {
+  border-left: 1px solid #ffd877;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+.related h4 {
+  margin: 0;
+  margin-left: 3%;
+  color: #b5460f;
+}
+
+.related a {
+  margin-left: 3%;
+  color: #004d4c;
+}
+
+.chapter {
+  border-bottom: 1px solid #c4f3f2;
+  margin: 0;
+  padding-block: 19px;
+}
+
+li {
+  margin: 15px;
+}
+
+footer {
+  margin-top: 60px;
+}
+
+footer a {
+  color: #004d4c;
 }
