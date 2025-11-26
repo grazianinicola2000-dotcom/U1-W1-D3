@@ -36,19 +36,27 @@ header p {
 }
 
 main {
-  margin-inline: 30%;
-  max-width: 40%;
+  margin-inline: auto;
+  width: 800px;
+}
+
+main p {
+  font-size: 15px;
+  margin-top: 50px;
 }
 
 main video {
   max-width: 100%;
   border-radius: 3%;
   box-shadow: 10px 10px 5px #dfe3e6;
+  margin-inline: auto;
+  display: block;
 }
 
 h1 {
   text-align: center;
   color: #333333;
+  margin-block: 50px;
 }
 
 h6 {
